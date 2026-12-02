@@ -1,7 +1,7 @@
 Name:           ea-cpanel-tools
 Version:        1.0
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4548 for more details
-%define release_prefix 128
+%define release_prefix 129
 Release:        %{release_prefix}%{?dist}.cpanel
 Summary:        EasyApache4 Tools that interacts with cPanel
 License:        GPL
@@ -111,6 +111,7 @@ ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php72
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php73
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php74
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php80
+ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php82
 
 mkdir -p %{buildroot}/etc/cpanel/ea4/recommendations/ea-tomcat85
 %{__install} %{SOURCE17} %{buildroot}/etc/cpanel/ea4/recommendations/ea-tomcat85/eol.json
@@ -189,6 +190,9 @@ chmod 700 %{buildroot}/var/log/cpanel-server-traffic/web
 rm -rf %{buildroot}
 
 %changelog
+* Tue Dec 01 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-129
+- EA4-432: Add EOL recommendation for ea-php82
+
 * Fri Nov 20 2026 Julian Brown <julian.brown@webpros.com> - 1.0-128
 - EA4-411: Update default_php_package
 
