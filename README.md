@@ -45,7 +45,7 @@ Like the other prefix file it should be: One package per line, no surrounding wh
 
 # About Recommendations
 
-[Documentation](https://documentation.cpanel.net/display/EA4/EasyApache+4+Recommendations)
+[Documentation](https://go.cpanel.net/EasyApache4Recommendations)
 
 ## When a PHP version goes EOL
 
