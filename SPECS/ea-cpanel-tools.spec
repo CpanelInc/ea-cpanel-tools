@@ -192,6 +192,7 @@ rm -rf %{buildroot}
 %changelog
 * Tue Dec 01 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-129
 - EA4-432: Add EOL recommendation for ea-php82
+- EA4-432: Bump oldest_supported_version to 8.3 and default_php_package to ea-php84
 
 * Fri Nov 20 2026 Julian Brown <julian.brown@webpros.com> - 1.0-128
 - EA4-411: Update default_php_package
