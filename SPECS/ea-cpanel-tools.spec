@@ -99,6 +99,10 @@ for pkg in php php-cli php-common; do
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php80-${pkg}
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php81-${pkg}
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php82-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php83-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php84-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php85-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php86-${pkg}
 done
 
 mkdir -p %{buildroot}/etc/cpanel/ea4/recommendations/ea-php54
@@ -193,6 +197,7 @@ rm -rf %{buildroot}
 %changelog
 * Fri Dec 18 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-130
 - EA4-431: Add EOL recommendation for ea-php81
+- EA4-431: Add the standard PHP recommendations for ea-php83 through ea-php86
 
 * Tue Dec 01 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-129
 - EA4-432: Add EOL recommendation for ea-php82
