@@ -1,7 +1,7 @@
 Name:           ea-cpanel-tools
 Version:        1.0
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4548 for more details
-%define release_prefix 129
+%define release_prefix 130
 Release:        %{release_prefix}%{?dist}.cpanel
 Summary:        EasyApache4 Tools that interacts with cPanel
 License:        GPL
@@ -99,6 +99,10 @@ for pkg in php php-cli php-common; do
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php80-${pkg}
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php81-${pkg}
     ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php82-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php83-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php84-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php85-${pkg}
+    ln -s ea-php54-${pkg} %{buildroot}/etc/cpanel/ea4/recommendations/ea-php86-${pkg}
 done
 
 mkdir -p %{buildroot}/etc/cpanel/ea4/recommendations/ea-php54
@@ -111,6 +115,7 @@ ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php72
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php73
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php74
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php80
+ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php81
 ln -s ea-php54 %{buildroot}/etc/cpanel/ea4/recommendations/ea-php82
 
 mkdir -p %{buildroot}/etc/cpanel/ea4/recommendations/ea-tomcat85
@@ -190,6 +195,10 @@ chmod 700 %{buildroot}/var/log/cpanel-server-traffic/web
 rm -rf %{buildroot}
 
 %changelog
+* Fri Dec 18 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-130
+- EA4-431: Add EOL recommendation for ea-php81
+- EA4-431: Add the standard PHP recommendations for ea-php83 through ea-php86
+
 * Tue Dec 01 2026 Erik Carlson <erik.carlson@webpros.com> - 1.0-129
 - EA4-432: Add EOL recommendation for ea-php82
 - EA4-432: Bump oldest_supported_version to 8.3 and default_php_package to ea-php84
